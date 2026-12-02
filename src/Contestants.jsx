@@ -29,15 +29,31 @@ const Contestants = () => {
       <div className='p-3'>
         <h2 className='text-center text-3xl font-bold text-gray-800 p-3'>Contenstants</h2>
         <div className='grid lg:grid-cols-4 md:grid-cols-3 sm:grid-cols-2 grid-cols-1 m-auto lg:gap-3 md:gap-5 sm:gap-5 gap-5 lg:w-250 md:w-190 sm:w-150 w-70'>
-            <div className='bg-gray-800 lg:w-60 lg:h-90 md:w-60 md:h-100 sm:w-75 sm:h-105 w-65 h-100 rounded-2xl'>
-                <img src={image} className="lg:w-60 lg:h-40 md:w-60 md:h-50 rounded-2xl" />
+          
+          <div className='bg-gray-800 lg:w-60 lg:h-90 md:w-60 md:h-100 sm:w-75 sm:h-105 w-65 h-100 rounded-2xl'>
+                <img src={image2} className="lg:w-60 lg:h-40 md:w-60 md:h-50 rounded-2xl" />
                 <h2 className='text-center text-[coral]'>1</h2>
+                <p className='text-white/50 p-2'>
+                  Name: Emma Walnut <br />
+                  Age: 28 <br />
+                  Country: USA <br />
+                  Occupation: Photographer <br />
+                  Votes: <span className='text-[coral]'>199</span>
+                </p>
+                <div className='text-center'>
+                    <Link to="/vote" className='px-8 py-1 bg-[coral] rounded-xl'>Vote</Link>
+                </div>
+            </div>
+          
+          <div className='bg-gray-800 lg:w-60 lg:h-90 md:w-60 md:h-100 sm:w-75 sm:h-105 w-65 h-100 rounded-2xl'>
+                <img src={image} className="lg:w-60 lg:h-40 md:w-60 md:h-50 rounded-2xl" />
+                <h2 className='text-center text-[coral]'>2</h2>
                 <p className='text-white/50 p-2'>
                   Name: Christiana John<br />
                   Age: 25 <br />
                   Country: USA <br />
                   Occupation: Model <br />
-                  Votes: <span className='text-[coral]'>185</span>
+                  Votes: <span className='text-[coral]'>182</span>
                 </p>
                 <div className='text-center'>
                     <Link to="/vote" className='px-8 py-1 bg-[coral] rounded-xl'>Vote</Link>
@@ -46,33 +62,20 @@ const Contestants = () => {
 
             <div className='bg-gray-800 lg:w-60 lg:h-90 md:w-60 md:h-100 sm:w-75 sm:h-105 w-65 h-100 rounded-2xl'>
                 <img src={image1} className="lg:w-60 lg:h-40 md:w-60 md:h-50 rounded-2xl" />
-                <h2 className='text-center text-[coral]'>2</h2>
+                <h2 className='text-center text-[coral]'>3</h2>
                 <p className='text-white/50 p-2'>
                   Name: Olivia <br />
                   Age: 26 <br />
                   Country: USA <br />
                   Occupation: Stylist <br />
-                  Votes: <span className='text-[coral]'>143</span>
+                  Votes: <span className='text-[coral]'>169</span>
                 </p>
                 <div className='text-center'>
                     <Link to="/vote" className='px-8 py-1 bg-[coral] rounded-xl'>Vote</Link>
                 </div>
             </div>
 
-            <div className='bg-gray-800 lg:w-60 lg:h-90 md:w-60 md:h-100 sm:w-75 sm:h-105 w-65 h-100 rounded-2xl'>
-                <img src={image2} className="lg:w-60 lg:h-40 md:w-60 md:h-50 rounded-2xl" />
-                <h2 className='text-center text-[coral]'>3</h2>
-                <p className='text-white/50 p-2'>
-                  Name: Emma Walnut <br />
-                  Age: 28 <br />
-                  Country: USA <br />
-                  Occupation: Photographer <br />
-                  Votes: <span className='text-[coral]'>120</span>
-                </p>
-                <div className='text-center'>
-                    <Link to="/vote" className='px-8 py-1 bg-[coral] rounded-xl'>Vote</Link>
-                </div>
-            </div>
+           
 
             <div className='bg-gray-800 lg:w-60 lg:h-90 md:w-60 md:h-100 sm:w-75 sm:h-105 w-65 h-100 rounded-2xl'>
                 <img src={image3} className="lg:w-60 lg:h-40 md:w-60 md:h-50 rounded-2xl" />
@@ -82,22 +85,22 @@ const Contestants = () => {
                   Age: 29 <br />
                   Country: USA <br />
                   Occupation: Stylist <br />
-                  Votes: <span className='text-[coral]'>115</span>
+                  Votes: <span className='text-[coral]'>131</span>
                 </p>
                 <div className='text-center'>
                     <Link to="/vote" className='px-8 py-1 bg-[coral] rounded-xl'>Vote</Link>
                 </div>
             </div>
 
-            <div className='bg-gray-800 lg:w-60 lg:h-90 md:w-60 md:h-100 sm:w-75 sm:h-105 w-65 h-100 rounded-2xl'>
-                <img src={image4} className="lg:w-60 lg:h-40 md:w-60 md:h-50 rounded-2xl" />
+          <div className='bg-gray-800 lg:w-60 lg:h-90 md:w-60 md:h-100 sm:w-75 sm:h-105 w-65 h-120 rounded-2xl'>
+                <img src={image21} className="lg:w-60 lg:h-40 md:w-60 md:h-50 rounded-2xl" />
                 <h2 className='text-center text-[coral]'>5</h2>
                 <p className='text-white/50 p-2'>
-                  Name: Ameli Robert <br />
-                  Age: 22 <br />
-                  Country: USA <br />
-                  Occupation: Model <br />
-                  Votes: <span className='text-[coral]'>109</span>
+                  Name: Ms Puiyi <br />
+                  Age: 29 <br />
+                  Country: Malaysia <br />
+                  Occupation: Model/Dj <br />
+                  Votes: <span className='text-[coral]'>108</span>
                 </p>
                 <div className='text-center'>
                     <Link to="/vote" className='px-8 py-1 bg-[coral] rounded-xl'>Vote</Link>
@@ -112,7 +115,7 @@ const Contestants = () => {
                   Age: 21 <br />
                   Country: Norway <br />
                   Occupation: Model <br />
-                  Votes: <span className='text-[coral]'>95</span>
+                  Votes: <span className='text-[coral]'>102</span>
                 </p>
                 <div className='text-center'>
                     <Link to="/vote" className='px-8 py-1 bg-[coral] rounded-xl'>Vote</Link>
@@ -127,7 +130,7 @@ const Contestants = () => {
                   Age: 23 <br />
                   Country: India <br />
                   Occupation: Model <br />
-                  Votes: <span className='text-[coral]'>90</span>
+                  Votes: <span className='text-[coral]'>99</span>
                 </p>
                 <div className='text-center'>
                     <Link to="/vote" className='px-8 py-1 bg-[coral] rounded-xl'>Vote</Link>
@@ -142,7 +145,7 @@ const Contestants = () => {
                   Age: 24 <br />
                   Country: Sweden <br />
                   Occupation: Model <br />
-                  Votes: <span className='text-[coral]'>87</span>
+                  Votes: <span className='text-[coral]'>97</span>
                 </p>
                 <div className='text-center'>
                     <Link to="/vote" className='px-8 py-1 bg-[coral] rounded-xl'>Vote</Link>
@@ -157,7 +160,7 @@ const Contestants = () => {
                   Age: 22 <br />
                   Country: France <br />
                   Occupation: Stylist <br />
-                  Votes: <span className='text-[coral]'>85</span>
+                  Votes: <span className='text-[coral]'>95</span>
                 </p>
                 <div className='text-center'>
                     <Link to="/vote" className='px-8 py-1 bg-[coral] rounded-xl'>Vote</Link>
@@ -172,7 +175,7 @@ const Contestants = () => {
                   Age: 27<br />
                   Country: Sweden <br />
                   Occupation: Photographer <br />
-                  Votes: <span className='text-[coral]'>78</span>
+                  Votes: <span className='text-[coral]'>88</span>
                 </p>
                 <div className='text-center'>
                     <Link to="/vote" className='px-8 py-1 bg-[coral] rounded-xl'>Vote</Link>
@@ -187,7 +190,7 @@ const Contestants = () => {
                   Age: 24 <br />
                   Country: South Korea <br />
                   Occupation: Model <br />
-                  Votes: <span className='text-[coral]'>75</span>
+                  Votes: <span className='text-[coral]'>85</span>
                 </p>
                 <div className='text-center'>
                     <Link to="/vote" className='px-8 py-1 bg-[coral] rounded-xl'>Vote</Link>
@@ -202,7 +205,7 @@ const Contestants = () => {
                   Age: 26 <br />
                   Country: USA <br />
                   Occupation: Model <br />
-                  Votes: <span className='text-[coral]'>72</span>
+                  Votes: <span className='text-[coral]'>82</span>
                 </p>
                 <div className='text-center'>
                     <Link to="/vote" className='px-8 py-1 bg-[coral] rounded-xl'>Vote</Link>
@@ -217,7 +220,7 @@ const Contestants = () => {
                   Age: 24 <br />
                   Country: China <br />
                   Occupation: Teacher <br />
-                  Votes: <span className='text-[coral]'>67</span>
+                  Votes: <span className='text-[coral]'>77</span>
                 </p>
                 <div className='text-center'>
                     <Link to="/vote" className='px-8 py-1 bg-[coral] rounded-xl'>Vote</Link>
@@ -232,7 +235,7 @@ const Contestants = () => {
                   Age: 22 <br />
                   Country: Ireland <br />
                   Occupation: Designer <br />
-                  Votes: <span className='text-[coral]'>61</span>
+                  Votes: <span className='text-[coral]'>71</span>
                 </p>
                 <div className='text-center'>
                     <Link to="/vote" className='px-8 py-1 bg-[coral] rounded-xl'>Vote</Link>
@@ -247,7 +250,7 @@ const Contestants = () => {
                   Age: 28 <br />
                   Country: Brazil <br />
                   Occupation: Designer <br />
-                  Votes: <span className='text-[coral]'>59</span>
+                  Votes: <span className='text-[coral]'>69</span>
                 </p>
                 <div className='text-center'>
                     <Link to="/vote" className='px-8 py-1 bg-[coral] rounded-xl'>Vote</Link>
@@ -262,7 +265,7 @@ const Contestants = () => {
                   Age: 28 <br />
                   Country: Philipine <br />
                   Occupation: Stylist <br />
-                  Votes: <span className='text-[coral]'>52</span>
+                  Votes: <span className='text-[coral]'>62</span>
                 </p>
                 <div className='text-center'>
                     <Link to="/vote" className='px-8 py-1 bg-[coral] rounded-xl'>Vote</Link>
@@ -277,22 +280,22 @@ const Contestants = () => {
                   Age: 24 <br />
                   Country: Mexico <br />
                   Occupation: Teacher <br />
-                  Votes: <span className='text-[coral]'>50</span>
+                  Votes: <span className='text-[coral]'>60</span>
                 </p>
                 <div className='text-center'>
                     <Link to="/vote" className='px-8 py-1 bg-[coral] rounded-xl'>Vote</Link>
                 </div>
             </div>
 
-            <div className='bg-gray-800 lg:w-60 lg:h-90 md:w-60 md:h-100 sm:w-75 sm:h-105 w-65 h-120 rounded-2xl'>
-                <img src={image21} className="lg:w-60 lg:h-40 md:w-60 md:h-50 rounded-2xl" />
+             <div className='bg-gray-800 lg:w-60 lg:h-90 md:w-60 md:h-100 sm:w-75 sm:h-105 w-65 h-100 rounded-2xl'>
+                <img src={image4} className="lg:w-60 lg:h-40 md:w-60 md:h-50 rounded-2xl" />
                 <h2 className='text-center text-[coral]'>18</h2>
                 <p className='text-white/50 p-2'>
-                  Name: Ms Puiyi <br />
-                  Age: 29 <br />
-                  Country: Malaysia <br />
-                  Occupation: Model/Dj <br />
-                  Votes: <span className='text-[coral]'>48</span>
+                  Name: Ameli Robert <br />
+                  Age: 22 <br />
+                  Country: USA <br />
+                  Occupation: Model <br />
+                  Votes: <span className='text-[coral]'>57</span>
                 </p>
                 <div className='text-center'>
                     <Link to="/vote" className='px-8 py-1 bg-[coral] rounded-xl'>Vote</Link>
@@ -307,7 +310,7 @@ const Contestants = () => {
                   Age: 25 <br />
                   Country: Astria <br />
                   Occupation: Model <br />
-                  Votes: <span className='text-[coral]'>42</span>
+                  Votes: <span className='text-[coral]'>52</span>
                 </p>
                 <div className='text-center'>
                     <Link to="/vote" className='px-8 py-1 bg-[coral] rounded-xl'>Vote</Link>
@@ -322,7 +325,7 @@ const Contestants = () => {
                   Age: 23 <br />
                   Country: Scotland <br />
                   Occupation: Model <br />
-                  Votes: <span className='text-[coral]'>38</span>
+                  Votes: <span className='text-[coral]'>48</span>
                 </p>
                 <div className='text-center'>
                     <Link to="/vote" className='px-8 py-1 bg-[coral] rounded-xl'>Vote</Link>
